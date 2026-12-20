@@ -13,6 +13,7 @@ A summarized overview of all changes, per version of this project.
 ---
 
 ## v3.0.1-pre
+- Docs: Normalized LICENSE.md to the shared MIT text and added THIRD-PARTY-NOTICES.md.
 
 ---
 

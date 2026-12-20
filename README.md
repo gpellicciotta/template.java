@@ -47,6 +47,7 @@ template.java/
     gradle-daemon-jvm.properties  # pinned toolchain JDK version for the Gradle daemon itself
   gradlew / gradlew.bat
   LICENSE.md                # project license
+  THIRD-PARTY-NOTICES.md    # third-party licenses
   CHANGELOG.md              # versioned changes in reverse chronological order
   PLAN.md                   # task index link into .plan/, managed through the `plan` CLI
   AGENTS.md                 # instructions for AI coding agents
@@ -164,3 +165,6 @@ To do it by hand instead: copy this folder, then rename every occurrence of the 
 - `PLAN.md`, `.plan/`, and `plan.code-workspace` — leave them out, then run `plan init --store branch` in the new project
 
 Then follow [Quick Start](#quick-start) above to verify the rename didn't break anything before writing real code.
+
+## License
+Licensed under the [MIT License](LICENSE.md); see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
